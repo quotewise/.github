@@ -11,7 +11,7 @@ LLMs and web search invent quotes and sources. [Quotewise](https://quotewise.io/
 
 ## Start here: MCP in 30 seconds
 
-Add Quotewise to your AI tool. No signup. Anonymous use is limited to 20 requests/day.
+Add Quotewise to your AI tool. No signup: anonymous use includes 25 free credits.
 
 ```bash
 # Claude Code
