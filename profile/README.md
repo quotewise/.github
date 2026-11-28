@@ -16,12 +16,9 @@ Add Quotewise to your AI tool. No signup. Anonymous use is limited to 20 request
 ```bash
 # Claude Code
 claude mcp add --transport http quotewise https://mcp.quotewise.io/
-
-# Guided setup for other clients
-npx @quotewise/mcp setup
 ```
 
-Remote server: `https://mcp.quotewise.io/`. It works with Claude Code, Claude Desktop, ChatGPT (dev mode), Codex CLI, Gemini CLI and Cursor.
+Remote server: `https://mcp.quotewise.io/`. It works with Claude Code, Claude Desktop, ChatGPT (dev mode), Codex CLI, Gemini CLI and Cursor. One-click links and per-client setup: [quotewise.io/developers/mcp](https://quotewise.io/developers/mcp/).
 
 Then ask: *"Find me quotes about courage during setbacks, with sources."* Or: *"Did Einstein really say that?"*
 
@@ -38,8 +35,7 @@ Then ask: *"Find me quotes about courage during setbacks, with sources."* Or: *"
 
 | Repo | What it is |
 |---|---|
-| [**mcp**](https://github.com/quotewise/mcp) | The Quotewise MCP server, for quote search and attribution checks inside your AI tools. |
-| [**skills**](https://github.com/quotewise/skills) | Portable Agent Skill: any client that loads `SKILL.md` can use it. It calls the same MCP server, or the CLI when MCP isn't connected. Includes a Claude Code / Cowork plugin adapter. |
+| [**skills**](https://github.com/quotewise/skills) | Portable Agent Skill: any client that loads `SKILL.md` can use it. It calls the same MCP server, or the CLI when MCP isn't connected. Includes a Claude Code / Cowork plugin adapter, and the MCP server's setup guide and registry listing. |
 | [**quotewise-browser-extension**](https://github.com/quotewise/quotewise-browser-extension) | Quote Capture for Chrome and Firefox (MV3). Capture a quote from one post on X, Threads, Bluesky or Substack Notes, with author, source link and a duplicate check. Curators review new contributors' submissions. It only reads the single post you choose. Firefox: on addons.mozilla.org. Chrome: not yet in the Web Store, so build from source. |
 
 ## How we think about attribution
